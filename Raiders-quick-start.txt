@@ -1,4 +1,4 @@
-Reverse's Raid Mode | Raiders test build 0.15.0.1
+Reverse's Raid Mode | Windows x64 build 0.15.1
 
 Getting started
 
@@ -14,6 +14,8 @@ Getting started
    rosters detected Battle.net and Archon apps, your Windows default browser
    and other running browsers the scan recognizes. Apps you explicitly Bench
    or set to Flex are skipped. Use Ctrl-click or Shift-click to edit a group.
+   If the preview is more than five minutes old, choose Scan & preview again.
+   Your saved rules stay in place. Review the new list before starting.
 4. Choose Start raid to see the list of apps scheduled to close. Save your
    work first. At the bottom of this screen, choose how to start the raid:
    - Start session & resume my apps afterward. When the raid ends, Raid Mode
@@ -31,8 +33,12 @@ Getting started
    carry out your choice. Apps already running are left alone. Raid Mode
    also recognizes tray apps that have a desktop launcher or register for
    restart with Windows. Apps first launched during a raid and individual
-   background helpers are excluded from automatic reopening. A window waiting
-   for you to save stays open. See Activity for individual results.
+   background helpers are excluded from automatic reopening.
+
+If you open a Benched desktop app during a raid, Raid Mode asks it to close
+normally. If the window stays open, check for a save prompt. Raid Mode leaves
+that instance alone. Check Activity for details. Save your work first. Each
+app handles its own unsaved changes, and background processes can still close.
 
 Where your rules go
 
@@ -62,4 +68,4 @@ Giving feedback
 
 Tell Reverse which app you tested, the rule you picked, what you expected,
 and what happened. For a visual issue, a screenshot of the affected row or
-screen is helpful. Please mention build 0.15.0.1.
+screen is helpful. Please mention build 0.15.1.

@@ -10,16 +10,16 @@ Reverse's Raid Mode is a lightweight Windows app for WoW raiders. I built it to 
 - **End session** stops the checks and restores the startup entries it paused, or reports any restoration conflict. You can choose to reopen eligible desktop apps that closed at the start of the raid. Supported apps may bring back their own saved sessions.
 - Roster and return rules are saved locally at `%LOCALAPPDATA%\RaidModeRaiders\whitelist.json`. They aren't synchronized to a Microsoft account or bundled in the ZIP.
 
-## Review the Raiders test build
+## Download for Windows
 
-Download [Raiders 0.15.0 for Windows x64](https://github.com/SymbiSynth/reverses-raid-mode/releases/tag/v0.15.0-raiders). The ZIP includes the unsigned test build and a quick start guide.
+Get [Raid Mode 0.15.1 for Windows x64](https://github.com/SymbiSynth/reverses-raid-mode/releases/tag/v0.15.1). Choose `Raid-Mode-0.15.1-Windows-x64.zip` under **Assets**. It contains the unsigned app and `Start here.txt`.
 
 1. Extract the ZIP and open the EXE as your normal Windows user.
-2. Use **Scan & preview** to review the close list, including background apps. Set anything you need to keep to Rostered.
-3. Save your work before approving a session. An eligible app that starts after activation can be force-closed. The app cannot restore unsaved work.
+2. Use **Scan & preview** to review the close list, including background apps. Set anything you need to keep to Rostered. If the preview is over five minutes old, scan again. Your roster stays saved.
+3. Save your work before approving a session. If a Benched desktop window opens during the raid, Raid Mode asks it to close normally. If it stays open, check for a save prompt. Background processes can still be forced closed. Raid Mode cannot restore unsaved work.
 4. Use **End session** when you’re done. If Windows was interrupted while startup entries were paused, use **Recover session** before starting another raid.
 
-See the [quick start guide](Raiders-quick-start.txt) for the app controls and [technical addendum](Reverse%20Raid%20Mode%20Technical%20Addendum.pdf) for the implementation, Windows operations, recovery rules and test limits. The application does not automate gameplay. No Blizzard or guild endorsement is implied.
+See the [quick start guide](Raiders-quick-start.txt) for the current controls. The [technical addendum](Reverse%20Raid%20Mode%20Technical%20Addendum.pdf) covers 0.15.0. For the changes to app closing, preview expiry and restore checks, see the [0.15.1 release notes](https://github.com/SymbiSynth/reverses-raid-mode/releases/tag/v0.15.1). The application does not automate gameplay. No Blizzard or guild endorsement is implied.
 
 ## Source and build
 
