@@ -1,4 +1,4 @@
-Reverse's Raid Mode | Windows x64 build 0.15.1
+Reverse's Raid Mode | Windows x64 build 0.16.0
 
 Getting started
 
@@ -40,6 +40,32 @@ normally. If the window stays open, check for a save prompt. Raid Mode leaves
 that instance alone. Check Activity for details. Save your work first. Each
 app handles its own unsaved changes, and background processes can still close.
 
+Voice, overlays and recording
+
+Open Manage rules > Overlays and capture before starting. Keep Discord
+Rostered for voice. To test an overlay, turn it off for the game in the
+provider's settings; switch it back there to undo. Windows shortcuts open
+Game Bar and Captures settings only. End session does not undo changes
+you make outside Raid Mode. A running app is not proof of an active overlay.
+
+If recording, turn on Also roster OBS Studio with raid defaults. This
+optional setting remembers obs64.exe, obs32.exe, obs-browser-page.exe and
+obs-ffmpeg-mux.exe by name while raid defaults are on. Uncheck to undo.
+Your saved rules take priority. Check the Action column for all recording,
+voice, accessibility and plugin helpers. Do not start if any would close.
+
+Checking performance
+
+The first scheduled check after Start compares your verified user-session
+processes and the PC's available RAM (MiB) with the values before startup.
+Look in Activity before closing the app. This is a live comparison, not a
+log of memory freed by Raid Mode. Other apps affect both numbers. Ending
+before the first check produces no comparison.
+
+Open Compare frames.html in a browser to compare two PresentMon CSVs
+offline. The page explains how to record matching runs. PresentMon is a
+separate tool, not bundled. Neither process count nor RAM measures FPS.
+
 Where your rules go
 
 Changes save automatically to your Windows account as soon as you edit a rule.
@@ -68,4 +94,4 @@ Giving feedback
 
 Tell Reverse which app you tested, the rule you picked, what you expected,
 and what happened. For a visual issue, a screenshot of the affected row or
-screen is helpful. Please mention build 0.15.1.
+screen is helpful. Please mention build 0.16.0.
