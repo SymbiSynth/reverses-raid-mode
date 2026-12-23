@@ -1,4 +1,4 @@
-Reverse's Raid Mode | Windows x64 build 0.16.0
+Reverse's Raid Mode | Windows x64 build 0.16.1
 
 Getting started
 
@@ -60,11 +60,8 @@ The first scheduled check after Start compares your verified user-session
 processes and the PC's available RAM (MiB) with the values before startup.
 Look in Activity before closing the app. This is a live comparison, not a
 log of memory freed by Raid Mode. Other apps affect both numbers. Ending
-before the first check produces no comparison.
-
-Open Compare frames.html in a browser to compare two PresentMon CSVs
-offline. The page explains how to record matching runs. PresentMon is a
-separate tool, not bundled. Neither process count nor RAM measures FPS.
+before the first check produces no comparison. Neither number measures
+how smoothly the game runs.
 
 Where your rules go
 
@@ -94,4 +91,4 @@ Giving feedback
 
 Tell Reverse which app you tested, the rule you picked, what you expected,
 and what happened. For a visual issue, a screenshot of the affected row or
-screen is helpful. Please mention build 0.16.0.
+screen is helpful. Please mention build 0.16.1.
