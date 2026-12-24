@@ -1,4 +1,4 @@
-Reverse's Raid Mode | Windows x64 build 0.16.1
+Reverse's Raid Mode | Windows x64 build 0.17.0
 
 Getting started
 
@@ -7,28 +7,33 @@ Getting started
    Windows user. The first launch scans running and installed apps.
 2. Discord and World of Warcraft start Rostered. Other eligible apps start
    Benched, including apps first launched during a raid. Windows protections
-   stay on. In App Roster, right-click an app to change its rule. You can also
-   check several apps and choose Roster, Bench, or Flex above the table.
+   stay on. In App Roster, select an app to see its rule and preview action.
+   Selecting a row does not edit it. In Rule inspector choose Rostered,
+   Benched or Flex, or right-click the row. Your rules override defaults.
+   On a narrow window, click the row or choose Edit rules. Press Enter to
+   focus the inspector and Esc to return to the roster. Use / to search.
    Flex apps stay open unless you enable closing Flex apps in Details.
-3. Choose Scan & preview and review the Action column. Apply suggestions
+3. Scan & preview closes nothing. Review the Action column and startup
+   changes. Totals cover the full preview, not just the filtered rows.
+   Editing a rule or return choice requires another scan. Apply suggestions
    rosters detected Battle.net and Archon apps, your Windows default browser
    and other running browsers the scan recognizes. Apps you explicitly Bench
    or set to Flex are skipped. Use Ctrl-click or Shift-click to edit a group.
    If the preview is more than five minutes old, choose Scan & preview again.
    Your saved rules stay in place. Review the new list before starting.
-4. Choose Start raid to see the list of apps scheduled to close. Save your
-   work first. At the bottom of this screen, choose how to start the raid:
-   - Start session & resume my apps afterward. When the raid ends, Raid Mode
+4. Save your work first. Choose Review & start... to check the close list
+   and startup count. Choose what happens after this raid:
+   - Resume my apps. When the raid ends, Raid Mode
      reopens desktop apps it confirmed closed at the start. Apps that support
      restoring a session can bring back their tabs or documents. Other apps
      open normally. Unsaved work depends on the app.
-   - Start session & leave my apps closed. You can open them yourself whenever
+   - Leave my apps closed. You can open them yourself whenever
      you're ready.
-   - Start session & use my per-app choices. Raid Mode follows the After raid
+   - Use my per-app choices. Raid Mode follows the After raid
      choice you saved for each app. Apps without a choice stay closed.
-   The first two buttons override the individual choices for this raid.
-   Cancel takes you back to your preview. You choose each time, and Resume
-   is highlighted even if you chose something different last time.
+   The first two choices override individual choices for this raid only.
+   Resume starts highlighted each time. Selecting a choice updates the list
+   without starting. Press Start session to confirm, or Cancel to go back.
 5. Choose End session to stop monitoring, restore paused startup entries and
    carry out your choice. Apps already running are left alone. Raid Mode
    also recognizes tray apps that have a desktop launcher or register for
@@ -73,8 +78,8 @@ it. To find your settings, paste this into the File Explorer address bar:
 
 The file whitelist.json holds BOTH your Rostered and Benched lists. Moving
 the Raid Mode app or extracting another copy uses the same saved profile.
-To save an individual return preference, right-click an app in App Roster
-and choose After raid. You can set several selected apps together. Stay
+To save an individual return preference, use After raid in the inspector
+or the right-click menu. You can set several selected apps together. Stay
 closed, Start fresh and Resume if supported apply when you start a raid
 with Use my per-app choices. Start fresh opens a new window in supported
 apps. Other apps follow their own startup settings.
@@ -91,4 +96,4 @@ Giving feedback
 
 Tell Reverse which app you tested, the rule you picked, what you expected,
 and what happened. For a visual issue, a screenshot of the affected row or
-screen is helpful. Please mention build 0.16.1.
+screen is helpful. Please mention build 0.17.0.

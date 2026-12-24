@@ -10,14 +10,23 @@ Reverse's Raid Mode is a lightweight Windows app for WoW raiders. I built it to 
 - **End session** stops the checks and restores the startup entries it paused, or reports any restoration conflict. You can choose to reopen eligible desktop apps that closed at the start of the raid. Supported apps may bring back their own saved sessions.
 - Roster and return rules are saved locally at `%LOCALAPPDATA%\RaidModeRaiders\whitelist.json`. They aren't synchronized to a Microsoft account or bundled in the ZIP.
 
-## In 0.16.1
+## In 0.17.0
+
+- **Split Inspector:** Select an app to see its rule, preview action and **After raid** choice beside the roster. Selecting a row doesn't change the rule. On a narrow window, choose **Edit rules** to open the inspector.
+- **Benched** is red, **Rostered** is green and **Flex** is blue in both the roster and the inspector. High Contrast uses Windows system colors.
+- Click **Details** or press **Alt+Enter** to read about a row. The card stays open as you move into it and follows the same app through a roster refresh. Use **Back** or **Esc** to return.
+- Choose **Review & start…** to review the close list and decide which apps to bring back. Changing that choice updates the list without starting the raid. Press **Start session** to confirm.
+
+## Overlays and performance
 
 - **Manage rules → Overlays and capture** offers an optional OBS Studio default and links to Windows settings. Enabling that default does not override a manual Bench or Flex rule. An overlay reminder is not proof that recording is active. Review any voice, streaming and accessibility tools before starting.
 - The first routine check in a session shows your verified process count and the PC’s available memory before and after startup. These are snapshots, not an FPS estimate or a claim about the amount of memory Raid Mode freed.
 
 ## Download for Windows
 
-Get the [latest release for Windows x64](https://github.com/SymbiSynth/reverses-raid-mode/releases/latest). Choose the Windows x64 ZIP under **Assets**. The 0.16.1 package contains just the unsigned app and `Start here.txt`.
+Download [Raid Mode 0.17.0 for Windows x64](https://github.com/SymbiSynth/reverses-raid-mode/releases/download/v0.17.0/Raid-Mode-0.17.0-Windows-x64.zip) or check the [latest release](https://github.com/SymbiSynth/reverses-raid-mode/releases/latest). The Windows ZIP contains just the unsigned app and `Start here.txt`.
+
+Upgrading? Finish any active session or recovery, close the old version and extract the new ZIP into a separate folder. Your saved rules and return preferences carry over.
 
 1. Extract the ZIP and open the EXE as your normal Windows user.
 2. Use **Scan & preview** to review the close list, including background apps. Set anything you need to keep to Rostered. If the preview is over five minutes old, scan again. Your roster stays saved.
